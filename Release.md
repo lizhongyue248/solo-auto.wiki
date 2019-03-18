@@ -1,6 +1,3 @@
-Welcome to the solo-auto wiki!
-
-# Release
 
 ## 七牛云
 
