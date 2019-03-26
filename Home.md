@@ -7,7 +7,7 @@ Welcome to the solo-auto wiki!
 
 ## github
 
-[Release](https://github.com/lizhongyue248/solo-auto/releases)
+- [Release](https://github.com/lizhongyue248/solo-auto/releases)
 
 ## 更新记录
 
