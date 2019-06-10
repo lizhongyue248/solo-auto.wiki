@@ -11,6 +11,11 @@ Welcome to the solo-auto wiki!
 
 ## 更新记录
 
+### 2019-6-10 完成配置在线生成
+
+- github地址：[solo-auto-ui](https://github.com/lizhongyue248/solo-auto-ui)
+- 在线地址：[solo-auto-ui](https://lizhongyue248.github.io/solo-auto-ui/)
+
 ### 2019-3-18  v1.2.0-SNAPSHOT
 
 - 删除默认复制的 `favicon` 两个文件，见 [issue](https://github.com/b3log/solo/issues/12706?utm_source=hacpai.com)
